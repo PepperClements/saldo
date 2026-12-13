@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#122b25">
+<meta name="description" content="Demo de control de caja e inventario para pequeñas empresas en Colombia.">
+<title>Saldo — Control de caja</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<script src="access.js"></script>
+<link rel="stylesheet" href="style.css">
+<script src="inventory.js" defer></script>
+<script src="costing.js" defer></script>
+<script src="sales.js" defer></script>
+<script src="production.js" defer></script>
+<script src="ledger.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+<section id="auth-panel" class="panel" aria-labelledby="auth-title"><h1 id="auth-title">Saldo</h1>
+  <p id="auth-status" role="status">Conectando con Firebase…</p>
+  <button class="btn primary" id="sign-in" hidden>Continuar con Google</button>
+  <button class="btn" id="retry-access" hidden>Reintentar conexión</button>
+  <button class="btn" id="leave-login" hidden>Cerrar sesión</button>
+</section>
+<aside class="sidebar">
+  <a class="brand" href="#resumen" aria-label="Saldo, resumen"><span class="mark" data-icon="brand"></span><span>saldo<span class="brand-dot">.</span><small>CONTROL DE CAJA</small></span></a>
+  <div class="nav-title">ESPACIO DE TRABAJO</div>
+  <nav aria-label="Principal">
+    <a href="#resumen" data-page="resumen"><i data-icon="grid"></i>Resumen</a>
+    <a href="#movimientos" data-page="movimientos"><i data-icon="list"></i>Movimientos</a>
+    <a href="#cuentas" data-page="cuentas"><i data-icon="wallet"></i>Cuentas</a>
+    <a href="#inventario" data-page="inventario"><i data-icon="box"></i>Inventario</a>
+    <a href="#produccion" data-page="produccion"><i data-icon="order"></i>Producción</a>
+  </nav>
+  <div class="workspace"><div class="avatar">TD</div><div><strong>Taller Demo</strong><small>Espacio de prueba</small></div></div>
+</aside>
+<div class="frame">
+  <header class="top"><span><i data-icon="building"></i> Taller Demo</span><button class="btn" id="sign-out" hidden>Cerrar sesión</button><span class="sample"><span></span> Datos de ejemplo</span></header>
+  <main id="main" tabindex="-1"></main>
+  <footer>Demo · Los cambios se guardan en este navegador.</footer>
+</div>
+<dialog id="editor" aria-labelledby="dialog-title"></dialog>
+<div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

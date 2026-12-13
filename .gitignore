@@ -1,0 +1,21 @@
+# Only the reviewed browser application is published. New files are private by default.
+*
+!/.gitignore
+!/dist/
+/dist/*
+!/dist/index.html
+!/dist/style.css
+!/dist/manifest.webmanifest
+!/dist/icon.png
+!/dist/icon-512.png
+!/dist/access.js
+!/dist/app.js
+!/dist/costing.js
+!/dist/firebase-client.js
+!/dist/inventory.js
+!/dist/ledger.js
+!/dist/production.js
+!/dist/sales.js
+
+# The default rule covers Firebase configuration, credentials, .env files,
+# local admin tools, database exports, archives, and machine-specific files.
