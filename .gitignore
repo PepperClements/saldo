@@ -1,6 +1,7 @@
-# Only the reviewed browser application is published. New files are private by default.
+# Only the reviewed browser application and its README are published.
 *
 !/.gitignore
+!/README.md
 !/dist/
 /dist/*
 !/dist/index.html
